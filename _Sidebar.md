@@ -7,8 +7,8 @@
 ### Endpoints de Integração
 
 Contas bancárias
-* Listar
-* Detalhar
+* [GET] - Listar
+* [GET] Detalhar
 * Criar
 * Atualizar
 * Excluir
