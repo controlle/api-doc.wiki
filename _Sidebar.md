@@ -6,6 +6,9 @@
 
 ### Endpoints de Integração
 
+***
+
+
 Cartões de crédito
 * Listar
 * Detalhar
