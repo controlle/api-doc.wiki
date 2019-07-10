@@ -6,11 +6,16 @@
 
 ### Endpoints de Integração
 
-Lançamentos
-* Fazendo uma requisição
+Contas bancárias
+* Listar
+* Detalhar
+* Criar
+* Atualizar
+* Excluir
 
-Contatos
-* [Fazendo uma requisição](http://controlle.com)
+Usuários da conta
+* Listagem
+* Detalhes
 
 ### Atualizações
 * [Change Log](http://controlle.com)
