@@ -6,16 +6,58 @@
 
 ### Endpoints de Integração
 
-Contas bancárias
-* [GET] - Listar
-* [GET] Detalhar
+Cartões de crédito
+* Listar
+* Detalhar
 * Criar
 * Atualizar
 * Excluir
 
+Cartões de crédito _(Faturas)_
+* Listar
+* Detalhar
+* Pagamento
+
+Categorias
+* Listar
+* Detalhar
+* Criar
+* Atualizar
+* Excluir
+
+Centro de custos
+* Listar
+* Detalhar
+* Criar
+* Atualizar
+* Excluir
+
+Contas bancárias
+* Listar
+* Detalhar
+* Criar
+* Atualizar
+* Excluir
+
+Contatos
+* Listar
+* Detalhar
+* Criar
+* Atualizar
+* Excluir
+
+Lançamentos
+* Listar
+* Detalhar
+* Criar
+* Criar - recorrente - fixa
+* Criar - recorrente - parcelada
+* Atualizar
+* Excluir
+
 Usuários da conta
-* Listagem
-* Detalhes
+* Listar
+* Detalhar
 
 ### Atualizações
 * [Change Log](http://controlle.com)
