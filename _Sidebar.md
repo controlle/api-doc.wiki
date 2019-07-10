@@ -8,3 +8,6 @@ Lançamentos
 
 Contatos
 * [Fazendo uma requisição](http://controlle.com)
+
+### Atualizações
+* [Change Log](http://controlle.com)
