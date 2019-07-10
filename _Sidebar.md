@@ -50,8 +50,9 @@ Lançamentos
 * Listar
 * Detalhar
 * Criar
-* Criar - recorrente - fixa
-* Criar - recorrente - parcelada
+* * Simples
+* * Recorrente _(fixa)_
+* * Recorrente _(Parcelada)_
 * Atualizar
 * Excluir
 
@@ -60,4 +61,4 @@ Usuários da conta
 * Detalhar
 
 ### Atualizações
-* [Change Log](http://controlle.com)
+* Change Log
