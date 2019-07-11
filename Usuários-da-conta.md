@@ -2,7 +2,7 @@
 
 #### Request:
 
-```GET /users```
+```[GET] /users```
 
 #### Response:
 
@@ -21,7 +21,7 @@
 
 #### Request:
 
-```GET /users/{id}```
+```[GET] /users/{id}```
 
 #### Response:
 
