@@ -31,7 +31,7 @@
 
 #### Request:
 
-```[GET] /tags/{id}```
+```[GET] /tags/{uid}```
 
 #### Response:
 
@@ -75,7 +75,7 @@
 
 #### Request:
 
-```[PUT] /tags/{id}```
+```[PUT] /tags/{uid}```
 
 #### Body:
 
@@ -100,7 +100,7 @@
 
 #### Request:
 
-```[DELETE] /tags/{id}```
+```[DELETE] /tags/{uid}```
 
 #### Response:
 
