@@ -2,7 +2,7 @@
 
 #### Request:
 
-```GET /categories```
+```[GET] /categories```
 
 #### Response:
 
@@ -47,7 +47,7 @@
 
 #### Request:
 
-```GET /categories/{id}```
+```[GET] /categories/{id}```
 
 #### Response:
 
@@ -66,7 +66,7 @@
 
 #### Request
 
-```POST /categories```
+```[POST] /categories```
 
 #### Body:
 
@@ -93,7 +93,7 @@
 
 #### Request:
 
-```PUT /categories/{id}```
+```[PUT] /categories/{id}```
 
 #### Body:
 
@@ -122,7 +122,7 @@ Ao excluir uma categoria, você pode informar uma outra categoria para substitui
 
 #### Request:
 
-```DELETE /categories/{id}```
+```[DELETE] /categories/{id}```
 
 #### Body:
 
