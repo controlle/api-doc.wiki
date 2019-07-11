@@ -1,4 +1,4 @@
-O recurso de tags está em fase de testes e será liberado em breve.
+> O recurso de tags está em fase de testes e será liberado em breve.
 
 ## Listar
 
