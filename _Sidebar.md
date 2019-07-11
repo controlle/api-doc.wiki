@@ -7,7 +7,7 @@
 ### Endpoints de Integração
 
 Cartões de crédito
-* [Listar]()
+* [Listar](Cartões-de-crédito#listar)
 * [Detalhar]()
 * [Criar]()
 * [Atualizar]()
