@@ -56,6 +56,13 @@ Movimentações
 * [Atualizar](Movimentações#atualizar)
 * [Excluir](Movimentações#excluir)
 
+Tags
+* [Listar](Tags#listar)
+* [Detalhar](Tags#detalhar)
+* [Criar](Tags#criar)
+* [Atualizar](Tags#atualizar)
+* [Excluir](Tags#excluir)
+
 Usuários da conta
 * [Listar](Usuários-da-conta#listar)
 * [Detalhar](Usuários-da-conta#detalhar)
