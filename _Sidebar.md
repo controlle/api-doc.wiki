@@ -61,4 +61,4 @@ Usuários da conta
 * [Detalhar](Usuários-da-conta#detalhar)
 
 ### Atualizações
-* [Change Log]()
+* [Change Log](Change-log)
