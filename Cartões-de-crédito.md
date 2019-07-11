@@ -2,7 +2,7 @@
 
 #### Request:
 
-```GET /credit_cards```
+```[GET] /credit_cards```
 
 #### Response:
 
@@ -43,7 +43,7 @@
 
 #### Request:
 
-```GET /credit_cards/{id}```
+```[GET] /credit_cards/{id}```
 
 #### Response
 
@@ -68,7 +68,7 @@
 
 ### Request:
 
-```POST /credit_cards```
+```[POST] /credit_cards```
 
 #### Body:
 
@@ -105,7 +105,7 @@
 
 #### Request:
 
-```PUT /categories/{id}```
+```[PUT] /categories/{id}```
 
 #### Body:
 
@@ -141,7 +141,7 @@
 
 #### Request:
 
-```DELETE /credit_cards/{id}```
+```[DELETE] /credit_cards/{id}```
 
 #### Response:
 
