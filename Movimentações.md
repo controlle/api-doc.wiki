@@ -1,5 +1,5 @@
 ## Listar
-A paginação de movimentações é feita com os parâmetros _start_date_ e _end_date_, conforme descrito na seção de [Paginação](https://github.com/controlle/api-doc/wiki/Pagina%C3%A7%C3%A3o). O periodo processado será sempre mês inteiro. Ou seja, seu _start_date_ é sempre processado como ```start_date.beginning_of_month``` e o seu _end_date_ é sempre convertido para ```end_date.end_of_month```.
+A paginação de movimentações é feita com os parâmetros _start_date_ e _end_date_, conforme descrito na seção de [Paginação](Paginação). O periodo processado será sempre mês inteiro. Ou seja, seu _start_date_ é sempre processado como ```start_date.beginning_of_month``` e o seu _end_date_ é sempre convertido para ```end_date.end_of_month```.
 
 #### Request:
 
