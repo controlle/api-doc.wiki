@@ -2,7 +2,7 @@
 
 #### Request:
 
-```GET /cost_centers```
+```[GET] /cost_centers```
 
 #### Response:
 
@@ -43,7 +43,7 @@
 
 #### Request:
 
-```GET /cost_centers/{id}```
+```[GET] /cost_centers/{id}```
 
 #### Response:
 
@@ -61,7 +61,7 @@
 
 #### Request:
 
-```POST /cost_centers```
+```[POST] /cost_centers```
 
 #### Body:
 
@@ -87,7 +87,7 @@
 
 #### Request:
 
-```PUT /cost_centers/{id}```
+```[PUT] /cost_centers/{id}```
 
 #### Body:
 
@@ -112,7 +112,7 @@
 
 #### Request:
 
-```DELETE /cost_centers/{id}```
+```[DELETE] /cost_centers/{id}```
 
 #### Response:
 
