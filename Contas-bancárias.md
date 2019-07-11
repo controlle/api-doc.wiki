@@ -1,4 +1,4 @@
-## Listar contas bancárias
+## Listar
 
 #### Request:
 
@@ -41,11 +41,11 @@
 ]
 ```
 
-## Detalhar conta bancária
+## Detalhar
 
 #### Request:
 
-```GET /accounts/3```
+```GET /accounts/{id}```
 
 #### Response:
 
@@ -62,7 +62,7 @@
 }
 ```
 
-## Criar conta bancária
+## Criar
 
 #### Request:
 
@@ -98,7 +98,7 @@
 
 #### Request:
 
-```PUT /accounts/18```
+```PUT /accounts/{id}```
 
 #### Body:
 
@@ -127,7 +127,7 @@
 
 #### Request:
 
-```DELETE /accounts/18```
+```DELETE /accounts/{id}```
 
 #### Response:
 
