@@ -1,4 +1,4 @@
-## v21
+## v2
 
-#### 10/07/2019
+#### v2.0.0 _10/07/2019_
 * Migração da versão readme para wiki da documentação da API Controlle.
