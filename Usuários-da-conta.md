@@ -1,5 +1,5 @@
-### Listar
----
+## Listar
+
 #### Request:
 
 ```GET /users```
@@ -17,11 +17,11 @@
 ]
 ```
 
-### Detalhar usuário
+## Detalhar usuário
 
 #### Request:
 
-```GET /users/3```
+```GET /users/{id}```
 
 #### Response:
 
