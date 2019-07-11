@@ -51,8 +51,8 @@ Lançamentos
 * [Detalhar]()
 * [Criar]()
   * [Simples]()
-  * Recorrente _(fixa)[_]()
-  * Recorrente _(Parcelada)[_]()
+  * [Recorrente]() _(fixa)_
+  * [Recorrente]() _(Parcelada)_
 * [Atualizar]()
 * [Excluir]()
 
@@ -61,4 +61,4 @@ Usuários da conta
 * [Detalhar]()
 
 ### Atualizações
-* Change [Log]()
+* [Change Log]()
