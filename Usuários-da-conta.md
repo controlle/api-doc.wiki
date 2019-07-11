@@ -17,7 +17,7 @@
 ]
 ```
 
-## Detalhar usuário
+## Detalhar
 
 #### Request:
 
