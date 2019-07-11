@@ -1,4 +1,5 @@
-## v2
+#### v2.1.0 _Aguardando liberação_
+* Adicionado recurso de [tags](Tags#list).
 
-#### v2.0.0 _10/07/2019_
+#### v2.0.0 _(10/07/2019)_
 * Migração da versão readme para wiki da documentação da API Controlle.
