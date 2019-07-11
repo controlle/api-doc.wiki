@@ -1,8 +1,8 @@
 ### Introdução
-* Fazendo uma requisição
-* Apenas JSON
-* Paginação
-* Erros
+* [Fazendo uma requisição](https://github.com/controlle/api-doc/wiki/Fazendo-uma-requisi%C3%A7%C3%A3o)
+* [Apenas JSON](https://github.com/controlle/api-doc/wiki/Apenas-JSON)
+* [Paginação](https://github.com/controlle/api-doc/wiki/Pagina%C3%A7%C3%A3o)
+* [Erros](https://github.com/controlle/api-doc/wiki/Erros)
 
 ### Endpoints de Integração
 
