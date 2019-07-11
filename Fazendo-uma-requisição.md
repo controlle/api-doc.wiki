@@ -1,5 +1,3 @@
-# Fazendo uma requisição
-
 A autenticação de todas request é via Http Basic com o Username e Password descritos abaixo:
 - Username: Email da conta do Controlle
 - Password: Token de acesso. Você consegue ele acessando sua conta do Controlle, na url https://app.controlle.com/configuracoes/api-keys.
