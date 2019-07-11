@@ -112,7 +112,7 @@
 }
 ```
 
-## Cria
+## Criar
 
 #### Request:
 
