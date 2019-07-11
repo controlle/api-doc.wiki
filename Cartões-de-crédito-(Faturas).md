@@ -2,7 +2,7 @@
 
 #### Request:
 
-```GET /credit_cards/{credit_card_id}/invoices```
+```[GET] /credit_cards/{credit_card_id}/invoices```
 
 #### Response:
 
@@ -147,7 +147,7 @@
 
 #### Request:
 
-```GET /credit_cards/{credit_card_id}/invoices/{id}```
+```[GET] /credit_cards/{credit_card_id}/invoices/{id}```
 
 #### Response:
 
@@ -227,7 +227,7 @@
 
 #### Request:
 
-```GET /credit_cards/{account_id}/invoices/{id}/payments```
+```[GET] /credit_cards/{account_id}/invoices/{id}/payments```
 
 #### Response:
 
