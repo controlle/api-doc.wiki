@@ -94,7 +94,7 @@
 }
 ```
 
-## Atualizar conta bancária
+## Atualizar
 
 #### Request:
 
@@ -123,7 +123,7 @@
 }
 ```
 
-## Excluir conta bancária
+## Excluir
 
 #### Request:
 
