@@ -1,13 +1,13 @@
 ## Listar
-A paginação de movimentações é feita com os parâmetros _start_date_ e _end_date_, conforme descrito na seção de [Paginação](https://github.com/controlle/api-doc/wiki/Pagina%C3%A7%C3%A3o). O periodo processado será sempre mês inteiro. Ou seja, seu start_date é sempre processado como ```start_date.beginning_of_month``` e o seu end_date é sempre convertido para ```end_date.end_of_month```.
+A paginação de movimentações é feita com os parâmetros _start_date_ e _end_date_, conforme descrito na seção de [Paginação](https://github.com/controlle/api-doc/wiki/Pagina%C3%A7%C3%A3o). O periodo processado será sempre mês inteiro. Ou seja, seu _start_date_ é sempre processado como ```start_date.beginning_of_month``` e o seu _end_date_ é sempre convertido para ```end_date.end_of_month```.
 
-### Request:
+#### Request:
 
-```GET /transactions```
+```[GET] /transactions```
 
-Parametros disponíveis: ```start_date, end_date, contact_id, cost_center_id, page ```
+Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, page ```
 
-### Response:
+#### Response:
 
 ```json
 [
@@ -110,13 +110,13 @@ Parametros disponíveis: ```start_date, end_date, contact_id, cost_center_id, pa
 ]
 ```
 
-# Detalhar uma movimentação
+## Detalhar
 
-### Request:
+#### Request:
 
-```GET /transactions/15```
+```[GET] /transactions/{id}```
 
-### Response:
+#### Response:
 
 ```json
 {
@@ -144,11 +144,11 @@ Parametros disponíveis: ```start_date, end_date, contact_id, cost_center_id, pa
 }
 ```
 
-# Cria uma movimentação
+## Criar _(simples)_
 
-### Request:
+#### Request:
 
-```POST /transactions```
+```[POST] /transactions```
 
 #### Body:
 
@@ -162,7 +162,7 @@ Parametros disponíveis: ```start_date, end_date, contact_id, cost_center_id, pa
 }
 ```
 
-### Response:
+#### Response:
 
 ```json
 {
@@ -191,13 +191,13 @@ Parametros disponíveis: ```start_date, end_date, contact_id, cost_center_id, pa
 ```
 
 
-# Cria uma movimentação recorrente (fixa)
+## Criar recorrente _(fixa)_
 
 Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly", "bimonthly", "trimonthly"]`
 
-### Request:
+#### Request:
 
-```POST /transactions```
+```[POST] /transactions```
 
 #### Body:
 
@@ -210,7 +210,7 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 }
 ```
 
-### Response:
+#### Response:
 
 ```json
 {
@@ -238,16 +238,13 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 }
 ```
 
-
-
-
-# Cria uma movimentação recorrente (parcelada)
+## Criar recorrente _(parcelada)_
 
 Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly", "bimonthly", "trimonthly"]`
 
-### Request:
+#### Request:
 
-```POST /transactions```
+```[POST] /transactions```
 
 #### Body:
 
@@ -260,7 +257,7 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 }
 ```
 
-### Response:
+#### Response:
 
 ```json
 {
@@ -288,14 +285,13 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 }
 ```
 
-
-# Atualizar uma movimentação
+## Atualizar
 
 No caso de movimentações fixas ou parceladas, para atualizar a movimentação e as próximas ocorrências envie o attributo `"update_future": true`; Caso queira atualizar todas as ocorrências, inclusive as anteriores, envie o attributo `"update_all": true`. Observe que este último pode alterar o saldo da conta caso as movimentações anteriores já estejam pagas/recebidas.
 
-### Request:
+#### Request:
 
-```PUT /transactions/101```
+```[PUT] /transactions/{id}```
 
 #### Body:
 
@@ -309,7 +305,7 @@ No caso de movimentações fixas ou parceladas, para atualizar a movimentação 
 }
 ```
 
-### Response:
+#### Response:
 
 ```json
 {
@@ -337,13 +333,13 @@ No caso de movimentações fixas ou parceladas, para atualizar a movimentação 
 }
 ```
 
-# Excluir movimentação
+## Excluir
 
 No caso de movimentações fixas ou parceladas, para excluir a movimentação e as próximas ocorrências envie o attributo `"update_future": true`; Caso queira excluir todas as ocorrências, inclusive as anteriores, envie o attributo `"update_all": true`. Observe que este último pode alterar o saldo da conta caso as movimentações anteriores já estejam pagas/recebidas.
 
-### Request:
+#### Request:
 
-```DELETE /transactions/101```
+```[DELETE] /transactions/101```
 
 
 #### Body:
@@ -354,7 +350,7 @@ No caso de movimentações fixas ou parceladas, para excluir a movimentação e 
 }
 ```
 
-### Response:
+#### Response:
 
 ```json
 {
