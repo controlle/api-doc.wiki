@@ -8,10 +8,10 @@
 
 Cartões de crédito
 * [Listar](Cartões-de-crédito#listar)
-* [Detalhar]()
-* [Criar]()
-* [Atualizar]()
-* [Excluir]()
+* [Detalhar](Cartões-de-crédito#detalhar)
+* [Criar](Cartões-de-crédito#criar)
+* [Atualizar](Cartões-de-crédito#atualizar)
+* [Excluir](Cartões-de-crédito#excluir)
 
 Cartões de crédito _(Faturas)_
 * [Listar]()
