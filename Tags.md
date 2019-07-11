@@ -1,1 +1,0 @@
-Este recurso está em fase de testes e será disponibilizado em breve.
