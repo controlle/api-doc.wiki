@@ -2,7 +2,7 @@
 
 #### Request:
 
-```GET /accounts```
+```[GET] /accounts```
 
 #### Response:
 
@@ -45,7 +45,7 @@
 
 #### Request:
 
-```GET /accounts/{id}```
+```[GET] /accounts/{id}```
 
 #### Response:
 
@@ -66,7 +66,7 @@
 
 #### Request:
 
-```POST /accounts```
+```[POST] /accounts```
 
 #### Body:
 
@@ -98,7 +98,7 @@
 
 #### Request:
 
-```PUT /accounts/{id}```
+```[PUT] /accounts/{id}```
 
 #### Body:
 
@@ -127,7 +127,7 @@
 
 #### Request:
 
-```DELETE /accounts/{id}```
+```[DELETE] /accounts/{id}```
 
 #### Response:
 
