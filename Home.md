@@ -1,1 +1,3 @@
-A API do Controlle possibilita que aplicações se comuniquem com a sua conta no sistema. Este documento explica como o Controlle funciona, quais são os objetos envolvidos e como esta comunicação pode ser feita. Esta é a primeira versão da API, ainda em versão beta, algumas mudanças e melhorias serão implementadas futuramente.
+A API do Controlle possibilita que aplicações se comuniquem com a sua conta no sistema. Este documento explica como o Controlle funciona, quais são os objetos envolvidos e como esta comunicação pode ser feita.
+
+> Versão da API: **v2**
