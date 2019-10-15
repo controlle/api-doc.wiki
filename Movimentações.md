@@ -14,7 +14,14 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
     {
         "id": 15,
         "description": "SAQUE LOT",
-        "date": "2015-09-06",
+        "date": "2019-10-10",
+        "competency_date": "2019-10-01",
+        "billing_date": "2019-10-18",
+        "tax_attrs": {
+            "fine": 2.22,
+            "interest": 3.21,
+            "discount": 2.11
+        },
         "paid": false,
         "amount_cents": -15000,
         "total_installments": 1,
@@ -38,7 +45,14 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
     {
         "id": 31,
         "description": "Lanche",
-        "date": "2015-09-02",
+        "date": "2019-10-10",
+        "competency_date": "2019-10-01",
+        "billing_date": "2019-10-18",
+        "tax_attrs": {
+            "fine": 2.22,
+            "interest": 3.21,
+            "discount": 2.11
+        },
         "paid": false,
         "amount_cents": -2098,
         "total_installments": 1,
@@ -62,7 +76,14 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
     {
         "id": 63,
         "description": "Gasolina",
-        "date": "2015-09-02",
+        "date": "2019-10-10",
+        "competency_date": "2019-10-01",
+        "billing_date": "2019-10-18",
+        "tax_attrs": {
+            "fine": 2.22,
+            "interest": 3.21,
+            "discount": 2.11
+        },
         "paid": false,
         "amount_cents": 20000,
         "total_installments": 1,
@@ -86,7 +107,14 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
     {
         "id": 83,
         "description": "Pagamento Julho de 2015",
-        "date": "2015-09-01",
+        "date": "2019-10-10",
+        "competency_date": "2019-10-01",
+        "billing_date": "2019-10-18",
+        "tax_attrs": {
+            "fine": 2.22,
+            "interest": 3.21,
+            "discount": 2.11
+        },
         "paid": true,
         "amount_cents": -20000,
         "total_installments": 1,
@@ -122,7 +150,14 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
 {
     "id": 15,
     "description": "SAQUE LOT",
-    "date": "2015-09-06",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+         "fine": 2.22,
+         "interest": 3.21,
+         "discount": 2.11
+    },
     "paid": false,
     "amount_cents": -15000,
     "total_installments": 1,
@@ -156,7 +191,14 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
 {
     "description": "Computador",
     "notes": "Pagamento via boleto",
-    "date": "2015-09-16",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "cost_center_id": "1",
     "amount_cents": "12578"
 }
@@ -168,7 +210,14 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
 {
     "id": 97,
     "description": "Computador",
-    "date": "2015-09-16",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "paid": false,
     "amount_cents": 0,
     "total_installments": 1,
@@ -205,7 +254,14 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 {
     "description": "Despesa fixa",
     "notes": "Pagamento via boleto",
-    "date": "2015-09-16",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "recurrence_attributes": {"periodicity": "monthly"}
 }
 ```
@@ -216,7 +272,14 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 {
     "id": 97,
     "description": "Despesa fixa",
-    "date": "2015-09-16",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "paid": false,
     "amount_cents": 0,
     "total_installments": 1,
@@ -252,7 +315,14 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 {
     "description": "Despesa parcelada",
     "notes": "Pagamento via boleto",
-    "date": "2015-09-16",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "installments_attributes": {"periodicity": "monthly", "total": 12}
 }
 ```
@@ -263,7 +333,14 @@ Os valores para `periodicity` são: `["monthly", "yearly", "weekly", "biweekly",
 {
     "id": 97,
     "description": "Despesa parcelada",
-    "date": "2015-09-16",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "paid": false,
     "amount_cents": 0,
     "total_installments": 12,
@@ -300,7 +377,14 @@ No caso de movimentações fixas ou parceladas, para atualizar a movimentação 
     "description": "Updated parcelada via API",
     "notes": "Pagamento via boleto",
     "amount_cents": 20050,
-    "date": "2015-12-20",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "update_future": true
 }
 ```
@@ -311,7 +395,14 @@ No caso de movimentações fixas ou parceladas, para atualizar a movimentação 
 {
     "id": 101,
     "description": "Updated parcelada via API",
-    "date": "2015-12-20",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "paid": false,
     "amount_cents": -20050,
     "total_installments": 1,
@@ -356,7 +447,14 @@ No caso de movimentações fixas ou parceladas, para excluir a movimentação e 
 {
     "id": 101,
     "description": "Updated parcelada via API",
-    "date": "2015-12-20",
+    "date": "2019-10-10",
+    "competency_date": "2019-10-01",
+    "billing_date": "2019-10-18",
+    "tax_attrs": {
+        "fine": 2.22,
+        "interest": 3.21,
+        "discount": 2.11
+    },
     "paid": false,
     "amount_cents": -20050,
     "total_installments": 1,
