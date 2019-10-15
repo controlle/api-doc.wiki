@@ -42,8 +42,8 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
         "competency_date": "2019-10-01",
         "billing_date": "2019-10-18",
         "tax_attrs": {
-            "fine": 222,
-            "interest": 321,
+            "fine": 2.22,
+            "interest": 3.21,
             "discount": 0
         },
         "paid": false,
@@ -76,7 +76,7 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
         "tax_attrs": {
             "fine": 0,
             "interest": 0,
-            "discount": 2150
+            "discount": 21.50
         },
         "paid": false,
         "amount_cents": 20000,
@@ -142,8 +142,8 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
     "competency_date": "2019-10-01",
     "billing_date": "2019-10-18",
     "tax_attrs": {
-         "fine": 222,
-         "interest": 321,
+         "fine": 2.22,
+         "interest": 3.21,
          "discount": 0
     },
     "paid": false,
