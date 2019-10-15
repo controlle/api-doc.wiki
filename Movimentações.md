@@ -15,13 +15,6 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
         "id": 15,
         "description": "SAQUE LOT",
         "date": "2019-10-10",
-        "competency_date": "2019-10-01",
-        "billing_date": "2019-10-18",
-        "tax_attrs": {
-            "fine": 2.22,
-            "interest": 3.21,
-            "discount": 2.11
-        },
         "paid": false,
         "amount_cents": -15000,
         "total_installments": 1,
@@ -49,12 +42,13 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
         "competency_date": "2019-10-01",
         "billing_date": "2019-10-18",
         "tax_attrs": {
-            "fine": 2.22,
-            "interest": 3.21,
-            "discount": 2.11
+            "fine": 222,
+            "interest": 321,
+            "discount": 0
         },
         "paid": false,
         "amount_cents": -2098,
+        "original_amount_cents": -2543,
         "total_installments": 1,
         "installment": 1,
         "recurring": false,
@@ -80,12 +74,13 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
         "competency_date": "2019-10-01",
         "billing_date": "2019-10-18",
         "tax_attrs": {
-            "fine": 2.22,
-            "interest": 3.21,
-            "discount": 2.11
+            "fine": 0,
+            "interest": 0,
+            "discount": 2150
         },
         "paid": false,
         "amount_cents": 20000,
+        "original_amount_cents": 17850,
         "total_installments": 1,
         "installment": 1,
         "recurring": false,
@@ -108,13 +103,6 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
         "id": 83,
         "description": "Pagamento Julho de 2015",
         "date": "2019-10-10",
-        "competency_date": "2019-10-01",
-        "billing_date": "2019-10-18",
-        "tax_attrs": {
-            "fine": 2.22,
-            "interest": 3.21,
-            "discount": 2.11
-        },
         "paid": true,
         "amount_cents": -20000,
         "total_installments": 1,
@@ -154,12 +142,13 @@ Parâmetros disponíveis: ```start_date, end_date, contact_id, cost_center_id, p
     "competency_date": "2019-10-01",
     "billing_date": "2019-10-18",
     "tax_attrs": {
-         "fine": 2.22,
-         "interest": 3.21,
-         "discount": 2.11
+         "fine": 222,
+         "interest": 321,
+         "discount": 0
     },
     "paid": false,
     "amount_cents": -15000,
+    "original_amount_cents": -15543,
     "total_installments": 1,
     "installment": 1,
     "recurring": false,
