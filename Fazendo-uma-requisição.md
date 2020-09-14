@@ -7,9 +7,17 @@ Todas as requisições são criptografadas, o Controlle não aceita requisiçõe
 Todas as requisições à API do Controlle devem ser acompanhadas do header User-Agent, use este header para informar qual é a sua aplicação e qual o seu email para contato. Veja um exemplos de como você pode se identificar usando o header User-Agent:
 
 ```
-User-Agent: Controle de Estoque (meuemail@meudominio.com.br)
+User-Agent: Controle de Estoque (seuemail@seudominio.com.br)
 ```
 
 Se você não informar este header, você receberá ```400 Bad Request``` como resposta.
 
-Veja um exemplo de requisição utilizando o Postman:
+***
+
+**Exemplo do User-Agent no Postman:**
+
+![User-agent](https://github.com/controlle/api-doc/blob/master/api_user_agent.png)
+
+**Exemplo do Authorization no Postman:**
+
+![Authorization](https://github.com/controlle/api-doc/blob/master/api_authorization.png)
